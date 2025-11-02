@@ -1,0 +1,45 @@
+{
+  "validUser": {
+    "name": "Test User",
+    "email": "testuser@example.com",
+    "password": "Test@123",
+    "title": "Mr",
+    "day": "15",
+    "month": "6",
+    "year": "1990",
+    "newsletter": true,
+    "offers": true,
+    "firstName": "Test",
+    "lastName": "User",
+    "company": "Test Company",
+    "address1": "123 Test Street",
+    "address2": "Apt 4B",
+    "country": "United States",
+    "state": "California",
+    "city": "Los Angeles",
+    "zipcode": "90210",
+    "mobileNumber": "+1234567890"
+  },
+  "existingUser": {
+    "name": "Existing User",
+    "email": "existing@example.com",
+    "password": "Existing@123"
+  },
+  "invalidLogin": {
+    "email": "invalid@example.com",
+    "password": "wrongpassword"
+  },
+  "contactForm": {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "subject": "Test Inquiry",
+    "message": "This is a test message for the contact form automation."
+  },
+  "searchProduct": {
+    "searchTerm": "top",
+    "expectedProduct": "Blue Top"
+  },
+  "subscription": {
+    "email": "newsletter@example.com"
+  }
+}
